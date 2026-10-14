@@ -1,0 +1,167 @@
+[{
+  "_id": 1,
+  "nombre": "Cristian",
+  "apellidos": "Sáez García",
+  "telefono": "651173240",
+  "email": "saezgarciacristian@email.com",
+  "datos_bancarios": "ES2100000000000000000000",
+  "proxima_cita": {
+    "id_cita": 101,
+    "fecha_hora": "2026-06-15T10:30:00",
+    "servicio": "Corte de Pelo Degradado",
+    "precio": 15,
+    "estado": "Pendiente"
+  }
+},
+{
+  "_id": 2,
+  "nombre": "Elena",
+  "apellidos": "Gómez Pastor",
+  "telefono": "622334455",
+  "email": "elena.gomez@email.com",
+  "datos_bancarios": "ES2100002222"
+},
+{
+  "_id": 3,
+  "nombre": "Carlos",
+  "apellidos": "Marín Soler",
+  "telefono": "633445566",
+  "email": "carlos.marin@email.com",
+  "datos_bancarios": "ES2100003333"
+},
+{
+  "_id": 4,
+  "nombre": "Javier",
+  "apellidos": "Moreno Amat",
+  "telefono": "644556677",
+  "email": "javier.moreno@email.com",
+  "datos_bancarios": "ES2100004444"
+},
+{
+  "_id": 5,
+  "nombre": "Esther",
+  "apellidos": "Aguado Sahagún",
+  "telefono": "655667788",
+  "email": "esther.aguado@email.com",
+  "datos_bancarios": "ES2100005555"
+},
+{
+  "_id": 6,
+  "nombre": "David",
+  "apellidos": "López Vila",
+  "telefono": "666778899",
+  "email": "david.lopez@email.com",
+  "datos_bancarios": "ES2100006666"
+},
+{
+  "_id": 7,
+  "nombre": "María",
+  "apellidos": "García Herrero",
+  "telefono": "677889900",
+  "email": "maria.garcia@email.com",
+  "datos_bancarios": "ES2100007777"
+},
+{
+  "_id": 8,
+  "nombre": "Sergio",
+  "apellidos": "Pérez Torres",
+  "telefono": "688990011",
+  "email": "sergio.perez@email.com",
+  "datos_bancarios": "ES2100008888"
+},
+{
+  "_id": 9,
+  "nombre": "Lucía",
+  "apellidos": "Sánchez Ibáñez",
+  "telefono": "699001122",
+  "email": "lucia.sanchez@email.com",
+  "datos_bancarios": "ES2100009999"
+},
+{
+  "_id": 10,
+  "nombre": "Dani",
+  "apellidos": "Martínez Campos",
+  "telefono": "600112233",
+  "email": "dani.martinez@email.com",
+  "datos_bancarios": "ES2100001010"
+},
+{
+  "_id": 11,
+  "nombre": "Raúl",
+  "apellidos": "Navarro Ortiz",
+  "telefono": "611445566",
+  "email": "raul.navarro@email.com",
+  "datos_bancarios": "ES2100001111"
+},
+{
+  "_id": 12,
+  "nombre": "Laura",
+  "apellidos": "Giménez Blasco",
+  "telefono": "622556677",
+  "email": "laura.gimenez@email.com",
+  "datos_bancarios": "ES2100001212"
+},
+{
+  "_id": 13,
+  "nombre": "Marcos",
+  "apellidos": "Molina Beltrán",
+  "telefono": "633667788",
+  "email": "marcos.molina@email.com",
+  "datos_bancarios": "ES2100001313"
+},
+{
+  "_id": 14,
+  "nombre": "Sara",
+  "apellidos": "Delgado Pascual",
+  "telefono": "644778899",
+  "email": "sara.delgado@email.com",
+  "datos_bancarios": "ES2100001414"
+},
+{
+  "_id": 15,
+  "nombre": "Pablo",
+  "apellidos": "Rubio Ferrer",
+  "telefono": "655889900",
+  "email": "pablo.rubio@email.com",
+  "datos_bancarios": "ES2100001515"
+},
+{
+  "_id": 16,
+  "nombre": "Alba",
+  "apellidos": "Crespo Moya",
+  "telefono": "666990011",
+  "email": "alba.crespo@email.com",
+  "datos_bancarios": "ES2100001616"
+},
+{
+  "_id": 17,
+  "nombre": "Adrián",
+  "apellidos": "Serrano Ruiz",
+  "telefono": "677001122",
+  "email": "adrian.serrano@email.com",
+  "datos_bancarios": "ES2100001717"
+},
+{
+  "_id": 18,
+  "nombre": "Marta",
+  "apellidos": "Cano Gimeno",
+  "telefono": "688112233",
+  "email": "marta.cano@email.com",
+  "datos_bancarios": "ES2100001818"
+},
+{
+  "_id": 19,
+  "nombre": "Jorge",
+  "apellidos": "Vidal Pastor",
+  "telefono": "699223344",
+  "email": "jorge.vidal@email.com",
+  "datos_bancarios": "ES2100001919"
+},
+{
+  "_id": 20,
+  "nombre": "Paula",
+  "apellidos": "Marín Ortiz",
+  "telefono": "600334455",
+  "email": "paula.marin@email.com",
+  "datos_bancarios": "ES2100002020"
+}]

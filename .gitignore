@@ -1,0 +1,13 @@
+# Entornos y compilados de Java / Android Studio
+build/
+out/
+bin/
+.idea/
+.gradle/
+*.apk
+*.jar
+*.exe
+*.iso
+
+# Si usas node (para diseño de interfaces o web)
+node_modules/*.exe

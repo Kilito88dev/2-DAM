@@ -1,0 +1,369 @@
+[{
+  "_id": "salon_degradapp",
+  "nombre_comercial": "DegradApp Platform",
+  "finanzas": {
+    "ingresos_totales_eur": 120,
+    "solicitudes_pendientes_recuento": 4,
+    "valoraciones_recibidas": 1
+  },
+  "catalogo_servicios": [
+    {
+      "id_servicio": "S01",
+      "nombre": "Corte de Pelo Degradado",
+      "precio": 17,
+      "duracion_min": 45
+    },
+    {
+      "id_servicio": "S02",
+      "nombre": "Afeitado y Arreglo de Barba",
+      "precio": 8,
+      "duracion_min": 30
+    },
+    {
+      "id_servicio": "S03",
+      "nombre": "Pelo + Barba",
+      "precio": 22,
+      "duracion_min": 60
+    }
+  ]
+},
+{
+  "_id": 201,
+  "fecha_hora": "2026-06-08T09:30:00",
+  "estado": "Completada",
+  "metodo_pago": "Efectivo",
+  "cliente_id": 1,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado",
+    "precio": 15,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-101",
+    "total": 15,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 202,
+  "fecha_hora": "2026-06-08T11:00:00",
+  "estado": "Completada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 3,
+  "servicio": {
+    "nombre_servicio": "Afeitado y Arreglo de Barba",
+    "precio": 10,
+    "duracion_min": 20
+  },
+  "factura": {
+    "id_factura": "FAC-2026-102",
+    "total": 10,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 203,
+  "fecha_hora": "2026-06-09T10:00:00",
+  "estado": "Completada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 6,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado + Barba",
+    "precio": 22,
+    "duracion_min": 45
+  },
+  "factura": {
+    "id_factura": "FAC-2026-103",
+    "total": 22,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 204,
+  "fecha_hora": "2026-06-09T16:30:00",
+  "estado": "Completada",
+  "metodo_pago": "Efectivo",
+  "cliente_id": 10,
+  "servicio": {
+    "nombre_servicio": "Lavado y Peinado Premium",
+    "precio": 18,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-104",
+    "total": 18,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 205,
+  "fecha_hora": "2026-06-10T12:00:00",
+  "estado": "Completada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 4,
+  "servicio": {
+    "nombre_servicio": "Tinte y Tratamiento Capilar",
+    "precio": 45.5,
+    "duracion_min": 60
+  },
+  "factura": {
+    "id_factura": "FAC-2026-105",
+    "total": 45.5,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 206,
+  "fecha_hora": "2026-06-10T18:00:00",
+  "estado": "Completada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 13,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado",
+    "precio": 15,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-106",
+    "total": 15,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 207,
+  "fecha_hora": "2026-06-11T09:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 7,
+  "servicio": {
+    "nombre_servicio": "Tratamiento de Queratina",
+    "precio": 60,
+    "duracion_min": 90
+  },
+  "factura": {
+    "id_factura": "FAC-2026-107",
+    "total": 60,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 208,
+  "fecha_hora": "2026-06-11T11:30:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Efectivo",
+  "cliente_id": 8,
+  "servicio": {
+    "nombre_servicio": "Corte Infantil",
+    "precio": 12,
+    "duracion_min": 25
+  },
+  "factura": {
+    "id_factura": "FAC-2026-108",
+    "total": 12,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 209,
+  "fecha_hora": "2026-06-12T10:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 11,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado + Barba",
+    "precio": 22,
+    "duracion_min": 45
+  },
+  "factura": {
+    "id_factura": "FAC-2026-109",
+    "total": 22,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 210,
+  "fecha_hora": "2026-06-12T17:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 14,
+  "servicio": {
+    "nombre_servicio": "Tinte Camuflaje Canas",
+    "precio": 25,
+    "duracion_min": 40
+  },
+  "factura": {
+    "id_factura": "FAC-2026-110",
+    "total": 25,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 211,
+  "fecha_hora": "2026-06-13T09:30:00",
+  "estado": "Pendiente",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 5,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado",
+    "precio": 15,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-111",
+    "total": 15,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 212,
+  "fecha_hora": "2026-06-13T10:30:00",
+  "estado": "Pendiente",
+  "metodo_pago": "Efectivo",
+  "cliente_id": 9,
+  "servicio": {
+    "nombre_servicio": "Afeitado Clásico con Navaja y Toalla Caliente",
+    "precio": 14,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-112",
+    "total": 14,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 213,
+  "fecha_hora": "2026-06-13T12:00:00",
+  "estado": "Pendiente",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 12,
+  "servicio": {
+    "nombre_servicio": "Diseño de Cejas + Arreglo Barba",
+    "precio": 16,
+    "duracion_min": 35
+  },
+  "factura": {
+    "id_factura": "FAC-2026-113",
+    "total": 16,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 214,
+  "fecha_hora": "2026-06-13T13:00:00",
+  "estado": "Pendiente",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 15,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado",
+    "precio": 15,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-114",
+    "total": 15,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 215,
+  "fecha_hora": "2026-06-14T10:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Efectivo",
+  "cliente_id": 16,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado + Barba",
+    "precio": 22,
+    "duracion_min": 45
+  },
+  "factura": {
+    "id_factura": "FAC-2026-115",
+    "total": 22,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 216,
+  "fecha_hora": "2026-06-14T11:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 17,
+  "servicio": {
+    "nombre_servicio": "Exfoliación Facial + Lavado",
+    "precio": 20,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-116",
+    "total": 20,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 217,
+  "fecha_hora": "2026-06-14T12:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 18,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado",
+    "precio": 15,
+    "duracion_min": 30
+  },
+  "factura": {
+    "id_factura": "FAC-2026-117",
+    "total": 15,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 218,
+  "fecha_hora": "2026-06-14T16:00:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 19,
+  "servicio": {
+    "nombre_servicio": "Tinte y Tratamiento Capilar",
+    "precio": 45.5,
+    "duracion_min": 60
+  },
+  "factura": {
+    "id_factura": "FAC-2026-118",
+    "total": 45.5,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 219,
+  "fecha_hora": "2026-06-14T17:30:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Efectivo",
+  "cliente_id": 20,
+  "servicio": {
+    "nombre_servicio": "Afeitado y Arreglo de Barba",
+    "precio": 10,
+    "duracion_min": 20
+  },
+  "factura": {
+    "id_factura": "FAC-2026-119",
+    "total": 10,
+    "tipo": "Simplificada"
+  }
+},
+{
+  "_id": 220,
+  "fecha_hora": "2026-06-14T18:30:00",
+  "estado": "Confirmada",
+  "metodo_pago": "Tarjeta",
+  "cliente_id": 2,
+  "servicio": {
+    "nombre_servicio": "Corte de Pelo Degradado + Barba",
+    "precio": 22,
+    "duracion_min": 45
+  },
+  "factura": {
+    "id_factura": "FAC-2026-120",
+    "total": 22,
+    "tipo": "Simplificada"
+  }
+}]

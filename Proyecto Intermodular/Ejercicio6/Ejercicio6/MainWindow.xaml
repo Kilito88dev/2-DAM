@@ -1,0 +1,90 @@
+﻿<Window x:Class="Ejercicio6.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:mat="http://materialdesigninxaml.net/winfx/xaml/themes"
+        xmlns:local="clr-namespace:Ejercicio6"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="3*" />
+            <ColumnDefinition Width="5*" />
+        </Grid.ColumnDefinitions>
+        <Border BorderThickness="1" CornerRadius="50,50,50,50" BorderBrush="White" 
+  Background="White" Grid.ColumnSpan="2"/>
+        <Grid>
+            <Grid.OpacityMask>
+                <VisualBrush Visual="{Binding ElementName=Mask}" />
+            </Grid.OpacityMask>
+            <Border Name="Mask" BorderBrush="White" Background="White" 
+                CornerRadius="50 0 0 50" />
+            <!--  Image  -->
+            <Image Source="/Recursos/office.jpg" Stretch="UniformToFill" />
+            <TextBlock VerticalAlignment="Center" Text="Inventario Matisse" 
+                TextWrapping="WrapWithOverflow" Width="320" 
+                Foreground="White" FontSize="45" HorizontalAlignment="Left"  
+                Margin="30,0,0,0" FontWeight="Bold"/>
+        </Grid>
+        <Grid Grid.Column="1" Margin="60">
+            <!--  Aquí pondremos la parte derecha de la pantalla  -->
+
+            <!--  Primero definire cuantos "espacios" es decir, filas voy a utilizar, en este caso hay 8. Tambien lo que va a ocupar, en este caso, auto ocupa lo que arriba ya he definido  -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+
+            <TextBlock VerticalAlignment="Top"
+                       Text="LOGIN"
+                       Foreground="Black"
+                       FontSize="30"
+                       Grid.Row="0"
+                       FontWeight="Bold"/>
+            
+            <TextBlock VerticalAlignment="Top"
+                       Text="Inicia sesion en la aplicación"
+                       Foreground="Gray"
+                       FontSize="16"
+                       Grid.Row="1"/>
+            
+            <TextBox Grid.Row="2"
+                     mat:HintAssist.Hint="Nombre de usuario"
+                     Foreground="Black"
+                     FontWeight="Bold"
+                     Margin="0,20,0,0 "/>
+
+            <TextBox Grid.Row="3"
+                     mat:HintAssist.Hint="Password"
+                     Foreground="Black"
+                     FontWeight="Bold"
+                     Margin="0,10,0,0 "/>
+
+            <CheckBox Grid.Row="4"
+                      Content="Acepto los terminos de la Política de privacidad"
+                      
+                      />
+
+            <TextBox Grid.Row="5"/>
+
+            <TextBox Grid.Row="6"/>
+
+            <TextBlock VerticalAlignment="Top"
+                       Text="Login con redes sociales"
+                       Foreground="Gray"
+                       FontSize="16"
+                       Grid.Row="7"/>
+
+            <TextBox Grid.Row="6"/>
+
+        </Grid>
+    </Grid>
+
+</Window>
